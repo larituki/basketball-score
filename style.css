@@ -1,0 +1,74 @@
+/*@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@300&display=swap');*/
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double&display=swap');
+
+
+body {
+    font-family: "Bitcount Grid Double", system-ui;
+    background-color: #1E212B;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Home {
+    background-color:#4D8B31;
+    text-align: center;
+    width: 250px;
+    padding: 30px;
+    margin: 10px 20px 10px 10px;
+    min-height: 50vh;
+    border-radius: 10px;
+}
+
+.Home h1{
+    color:aliceblue;
+    font-size: 60px;
+   
+}
+
+.Home h2 {
+    background-color:#0e1111;
+    color:aliceblue;
+    font-size: 60px;
+    padding: 30px;
+    border-radius: 5px;
+}
+
+.Visitor {
+    background-color: #FF8427;
+    text-align: center;
+    width: 250px;
+    padding: 30px;
+    margin: 10px 10px 10px 20px;
+    min-height: 50vh;
+    border-radius: 10px;
+}
+
+.Visitor h1{
+    color: #FFFFFF;
+    font-size: 60px; 
+}
+
+.Visitor h2 {
+    background-color:#0e1111;
+    color: #FFFFFF;
+    font-size: 60px;
+    padding: 30px;
+    border-radius: 5px;
+}
+
+button {
+  background-color: red;
+  border: none;
+  border-radius: 7px;
+  color: #FFFFFF;
+  padding: 10px;
+  text-align: center;
+  text-decoration: none;
+  font-family: "Bitcount Grid Double", system-ui; 
+  display: inline-block;
+  font-size: 30px;
+  cursor: pointer;
+}

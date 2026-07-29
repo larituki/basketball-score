@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Basketball Scoreboard</title>
+</head>
+<body>
+    <div class="Home">
+        <div>
+            <h1>Home Team</h1>
+        </div>
+        <div>
+            <h2 id="home-score">0</h2>
+        </div>
+        <div>
+            <button id="home3-increment" onclick="add3Points()">+3</button>
+            <button id="home2-increment" onclick="add2Points()">+2</button>
+            <button id="home1-increment" onclick="add1Points()">+1</button>
+        </div>
+    </div>
+    <div class="Visitor">
+        <div>
+            <h1>Visitor Team</h1>
+        </div>
+        <div>
+            <h2 id="visitor-score">0</h2>
+        </div>
+        <div>
+            <button id="visitor3-increment" onclick="add3PointsVis()">+3</button>
+            <button id="visitor2-increment" onclick="add2PointsVis()">+2</button>
+            <button id="visitor1-increment" onclick="add1PointsVis()">+1</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
