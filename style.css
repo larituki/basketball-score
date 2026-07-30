@@ -1,6 +1,7 @@
 /*@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@300&display=swap');*/
-@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double&display=swap');
+/*@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double&display=swap');*/
 @import url('https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV@100..900,0&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
 
 
 
@@ -34,11 +35,11 @@ body {
 
 .Home h2 {
     background-color:#0e1111;
-    color:#FFFFFF;
+    color: #FFC800;
     font-size: 60px;
     padding: 30px;
     border-radius: 5px;
-    font-family: "Bitcount Grid Double", system-ui; 
+    font-family: "Pixelify Sans", sans-serif;
 }
 
 .Visitor {
@@ -58,11 +59,11 @@ body {
 
 .Visitor h2 {
     background-color:#0e1111;
-    color: #FFFFFF;
+    color: #FFC800;
     font-size: 60px;
     padding: 30px;
     border-radius: 5px;
-    font-family:"Bitcount Grid Double", system-ui; 
+    font-family: "Pixelify Sans", sans-serif;
 }
 
 button {
@@ -73,7 +74,7 @@ button {
   padding: 10px;
   text-align: center;
   text-decoration: none;
-  font-family: "Bitcount Grid Double", system-ui; 
+  font-family: "Pixelify Sans", sans-serif;
   display: inline-block;
   font-size: 30px;
   cursor: pointer;
